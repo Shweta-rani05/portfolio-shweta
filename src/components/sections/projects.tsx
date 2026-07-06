@@ -17,6 +17,30 @@ import {
 export default function Projects() {
   const projects = [
     {
+      title: "Where Is My Money Going? – AI Finance",
+      description:
+        "AI-powered MERN application helping users track expenses, analyze spending habits, and make smarter financial decisions.",
+      features: [
+        "AI expense tracking with automated transaction categorization and personalized insights.",
+        "Interactive dashboards for budgets, savings, and spending analytics using Recharts.",
+        "OCR-enabled bank statement upload with secure JWT authentication and responsive UX.",
+      ],
+      tech: [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "OCR",
+        "AI",
+        "JWT",
+        "Recharts",
+      ],
+      github: "https://github.com/Shweta-rani05/Where-is-my-Money-Going",
+      live: "https://where-is-my-money-going.vercel.app/",
+      screenshots: ["/where-is-my-money-going.png"],
+    },
+    {
       title: "SVN Jewellery - Full-Stack E-commerce Platform",
       description:
         "Architected a scalable, type-safe e-commerce platform with centralized TypeScript interfaces across the full stack.",
@@ -159,7 +183,19 @@ export default function Projects() {
               </div>
 
               {/* Project Info */}
-              <div className="p-6 md:p-8 flex flex-col">
+              <div className="p-6 md:p-8 flex flex-col h-full">
+                {project.badges && (
+                  <div className="flex flex-wrap gap-1.5 mb-2">
+                    {project.badges.map((badge, i) => (
+                      <span
+                        key={i}
+                        className="px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider rounded bg-primary text-primary-foreground"
+                      >
+                        {badge}
+                      </span>
+                    ))}
+                  </div>
+                )}
                 <h3 className="text-xl font-bold mb-3 group-hover:text-primary transition-colors leading-tight">
                   <a
                     href={project.live}
