@@ -183,19 +183,7 @@ export default function Projects() {
               </div>
 
               {/* Project Info */}
-              <div className="p-6 md:p-8 flex flex-col h-full">
-                {project.badges && (
-                  <div className="flex flex-wrap gap-1.5 mb-2">
-                    {project.badges.map((badge, i) => (
-                      <span
-                        key={i}
-                        className="px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider rounded bg-primary text-primary-foreground"
-                      >
-                        {badge}
-                      </span>
-                    ))}
-                  </div>
-                )}
+              <div className="p-6 md:p-8 flex flex-col">
                 <h3 className="text-xl font-bold mb-3 group-hover:text-primary transition-colors leading-tight">
                   <a
                     href={project.live}
