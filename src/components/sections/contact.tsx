@@ -185,7 +185,7 @@ export default function Contact() {
                 className="w-full rounded-full"
               >
                 <a
-                  href="https://drive.google.com/file/d/1XtB9d-Vo83Xmj79HJsLrZrLtCyk9HSM-/view?usp=sharing"
+                  href="/resume.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center justify-center gap-2"

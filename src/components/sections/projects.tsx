@@ -65,7 +65,7 @@ export default function Projects() {
     {
       title: "Wonderlust - AI-Powered Hotel Booking Platform",
       description:
-        "Production-ready hotel booking app with end-to-end booking flows, secure JWT authentication, and advanced search.",
+        "Production-ready hotel booking app with end-to-end booking flows, secure JWT authentication, advanced search, and AI smart assistance for personalized travel itineraries.",
       features: [
         "Built a production-ready MERN hotel booking platform with secure authentication, hotel listings, reviews, and end-to-end CRUD operations",
         "Integrated Google Gemini AI, Cloudinary, and Mapbox for personalized travel itineraries, image management, and interactive maps",
@@ -82,7 +82,7 @@ export default function Projects() {
       ],
       github: "https://github.com/Shweta-rani05/wonderlust-mern",
       live: "https://wonderlust-mern-kj89.onrender.com/",
-      screenshots: ["/wonderlust-home.png"],
+      screenshots: ["/wonderlust-new.png"],
     },
   ];
 
