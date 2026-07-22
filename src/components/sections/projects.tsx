@@ -41,12 +41,12 @@ export default function Projects() {
       screenshots: ["/where-is-my-money-going.png"],
     },
     {
-      title: "SVN Jewellery - Full-Stack E-commerce Platform",
+      title: "SVN Jewellery — AI-Powered Full-Stack E-Commerce Platform",
       description:
         "Architected a scalable, type-safe e-commerce platform with centralized TypeScript interfaces across the full stack.",
       features: [
         "Scalable Next.js + Node.js + MongoDB backend with type-safe TypeScript interfaces",
-        "Dynamic product variant system supporting real-time size, material, and stock updates",
+        "Built an AI Shopping Concierge featuring a Style Finder and personalized jewellery recommendations. ",
         "Stripe API for secure payments and Zustand for persistent cart state management",
       ],
       tech: [
@@ -60,16 +60,16 @@ export default function Projects() {
       ],
       github: "https://github.com/Shweta-rani05/SVN-Jewellery",
       live: "https://svn-jewellery.vercel.app",
-      screenshots: ["/svn-hero.png", "/svn-shop-look.png"],
+      screenshots: ["/svn-new.png", "/svn-shop-look.png"],
     },
     {
-      title: "Wonderlust - Full-Stack Hotel Booking Platform",
+      title: "Wonderlust - AI-Powered Hotel Booking Platform",
       description:
         "Production-ready hotel booking app with end-to-end booking flows, secure JWT authentication, and advanced search.",
       features: [
-        "15+ secure RESTful API endpoints with stateless JWT authentication",
-        "Password hashing with bcrypt and comprehensive error-handling middleware",
-        "Responsive mobile-first UI with advanced search filters and full CRUD listings",
+        "Built a production-ready MERN hotel booking platform with secure authentication, hotel listings, reviews, and end-to-end CRUD operations",
+        "Integrated Google Gemini AI, Cloudinary, and Mapbox for personalized travel itineraries, image management, and interactive maps",
+        "Developed a responsive, mobile-first experience with advanced search, dynamic filtering, and role-based access control.",
       ],
       tech: [
         "React.js",
