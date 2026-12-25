@@ -38,7 +38,10 @@ export default function Projects() {
       ],
       github: "https://github.com/Shweta-rani05/Where-is-my-Money-Going",
       live: "https://where-is-my-money-going.vercel.app/",
-      screenshots: ["/where-is-my-money-going.png"],
+      screenshots: [
+        "/where-is-my-money-going-1.png",
+        "/where-is-my-money-going-2.png",
+      ],
     },
     {
       title: "SVN Jewellery — AI-Powered Full-Stack E-Commerce Platform",
